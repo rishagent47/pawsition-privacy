@@ -14,21 +14,34 @@ h2{font-size:1.1em;margin-top:1.6em}
 <body>
 <main>
 <h1>Pawsition Privacy Policy</h1>
-<p><em>Last updated: 23 November 2026</em></p>
+<p><em>Last updated: 30 December 2026</em></p>
 <p>Pawsition ("the app") is a puzzle game published by Hakaru Games. The app is intended for players aged 13 and over.</p>
 
 <h2>What we collect</h2>
-<p>We (Hakaru Games) do not collect, store or sell personal information about you. The app has no user accounts of its own (it uses your Google Play Games profile), no chat, and we do not run servers of our own that receive your data. The app uses Google Firebase Analytics to understand how the game is played (see <a href="#analytics">Analytics</a>) and shows ads from Google AdMob, which collects some device data as described in <a href="#ads">Advertising</a>.</p>
+<p>We (Hakaru Games) do not ask for your name, email address or phone number, and we do not sell your data. The app has no user accounts of its own (it uses your Google Play Games profile), no chat, and we do not run servers of our own that receive your data. The Google services in the app do collect some data for us, such as device identifiers, how the game is used and your approximate location, which counts as personal data in many countries. They are Google Firebase Analytics and Firebase Remote Config (see <a href="#analytics">Analytics</a>), Firebase Crashlytics (see <a href="#crashes">Crash reports</a>), Google AdMob (see <a href="#ads">Advertising</a>), Google Play Games (see <a href="#cloud">Cloud save</a>) and Firebase Cloud Messaging (see <a href="#notifications">Notifications</a>).</p>
 
 <h2>Data stored on your device</h2>
-<p>Your game progress (current level, coins, boosters, daily streak, league score, cat outfits and settings) is saved on your device so you can continue where you left off. It is deleted when you uninstall the app or choose "Reset all progress" in Settings.</p>
-<p>The in-app League is simulated on your device with computer rivals. No information about you is sent to other players or to us.</p>
+<p>Your game progress (such as your current level, coins, boosters, daily streak, league score, cats, outfits and settings), and the League nickname and avatar if you choose them, are saved on your device so you can continue where you left off. Your answer to Google's consent form is kept on your device too. All of it is deleted from your device when you uninstall the app, and it is not part of Android's own backup. "Reset all progress" in Settings erases your game progress, nickname and avatar; your settings and notification choices stay. If you use cloud save, a copy is also kept in your Google account (see the next section).</p>
+<p>The in-app League is simulated on your device with computer rivals. Your nickname, avatar and score are not shown to other players.</p>
 
-<h2>Cloud save (Google Play Games)</h2>
-<p>To play, the app signs in to Google Play Games and keeps a copy of your game progress in your own Google account using Play Games Saved Games, so you never lose it and can restore it on another phone. On phones without Google Play Games the app plays without it. The app reads your Play Games display name only to show which account is linked. This data is stored and processed by Google, not by us; see the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. You can delete saved game data from the Google Play Games app at any time (see below).</p>
+<h2 id="cloud">Cloud save (Google Play Games)</h2>
+<p>On phones with Google Play services, the app asks you to sign in to Google Play Games when it starts, to keep your progress safe. If you have signed in before, or Google Play Games is set to sign you in automatically, this happens by itself. If signing in fails or you cancel it, you can choose "Play now, sign in later": you can play, your progress stays only on your phone, and the app asks again the next time it starts. On phones without Google Play services, the app does not ask, and your progress stays only on your phone.</p>
+<p>Once you are signed in, the app keeps a copy of its saved game in your own Google account using Play Games Saved Games, so you can restore it on another phone. The copy holds your game progress, your League nickname and avatar, and your settings, including your usage statistics and notification choices. If you restore a copy in which usage statistics are off, they are turned off on that phone too.</p>
+<p>When you sign in, Google gives the app your Play Games display name, player ID and profile picture. The app uses the name and ID only to show which account is linked and to notice when it changes, and keeps the ID on your device. It does not use or keep the picture. We do not receive any of this ourselves; it is stored and processed by Google. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. You can delete saved game data from the Google Play Games app at any time (see below).</p>
 
 <h2 id="analytics">Analytics and game tuning (Google Firebase)</h2>
-<p>The app uses Google Firebase Analytics to see how the game is played, so we can make it better: for example which levels are started and finished, how long they take, how often hints or the difficulty help are used, daily missions and gifts collected, and which optional reward videos are offered and watched. Firebase also collects basic device and app information (such as device model, operating system, language, app version and approximate country) and links these events to a random app instance ID. We do not send your name, email or Play Games identity to Firebase Analytics, and we only see aggregated reports. The app also uses Firebase Remote Config to fetch game settings (such as how often ads may appear or how soon help is offered) without an app update. Data is processed by Google under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and kept for up to 14 months.</p>
+<p>The app uses Google Firebase Analytics to see how the game is played, so we can make it better: for example which levels are started and finished, how long they take, your score, how often the difficulty help is used, your daily streak, daily missions and gifts collected, when full-screen ads are shown, and which optional reward videos are offered and watched. If something goes wrong in the app, it also reports the kind of error and where in the app's code it happened (see <a href="#crashes">Crash reports</a>). Firebase also collects basic device and app information (such as device model, operating system, language, app version and approximate location from your IP address). It links these events to a random app instance ID and, unless you have turned it off or not agreed to it, to your device's advertising ID. We do not send your name, email or Play Games identity to Firebase Analytics, and we only see aggregated reports.</p>
+<p>In the European Economic Area, the UK and Switzerland, Analytics stays off until you have answered Google's consent form, and it stays off if you do not agree. See <a href="#consent">Your choices and consent</a>.</p>
+<p>Wherever you are, you can turn analytics off at any time with the "Usage statistics" switch in the app's Settings. The app then sends no more analytics.</p>
+<p>The app also uses Firebase Remote Config to fetch game settings (such as how often ads may appear or how soon help is offered) without an app update. For this, everywhere, Firebase receives a random installation ID and basic device and app information (such as language, country, time zone and app version) when the app starts. Data is processed by Google under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, and analytics data is kept for up to 14 months.</p>
+
+<h2 id="crashes">Crash reports (Google Firebase Crashlytics)</h2>
+<p>The app uses Firebase Crashlytics so we can find and fix crashes. There are two parts:</p>
+<ul>
+<li><strong>Crashes.</strong> If the app crashes or stops responding, it sends a report the next time it starts. Each time you use the app, Crashlytics also sends basic session information, so we can see what share of players have crashes. In the European Economic Area, the UK and Switzerland, this happens only after you agree in Google's consent form; if you do not agree, nothing is sent and any report still on your device is deleted. In other countries this part is always on, and the "Usage statistics" switch in Settings does not turn it off.</li>
+<li><strong>Smaller errors, only with analytics.</strong> Errors the app recovers from are reported only while analytics is on. The report holds the kind of error and where in the app's code it happened, not the error's text.</li>
+</ul>
+<p>A report contains technical information: where in the code the problem happened, the technical error message of a crash, the time, the app version, the device model, the Android version, free memory and storage, whether the device is rooted, and random IDs for the installation and the session. While analytics is on, it can also contain the last few analytics events before the problem, such as "level started". We do not add your name, nickname, email or Play Games identity, and we do not use crash reports for advertising. Google keeps crash reports for 90 days before it starts deleting them.</p>
 
 <h2 id="ads">Advertising (Google AdMob)</h2>
 <p>The app is free and is supported by ads served by Google AdMob: short full-screen ads between some levels, and optional video ads you can choose to watch for a reward (such as a free hint or an extra fish). To show, measure and limit ads, and to prevent fraud, Google AdMob may collect and process:</p>
@@ -37,33 +50,53 @@ h2{font-size:1.1em;margin-top:1.6em}
 <li>your IP address and approximate location derived from it;</li>
 <li>device and app information (such as device model, operating system, language and app version) and how you interact with ads (for example impressions and taps).</li>
 </ul>
-<p>This data is collected and processed by Google, not by us, and is shared with Google for advertising purposes. Depending on your consent and settings, ads may be personalised based on your interests. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p>This data is collected and processed by Google, not by us, and is shared with Google for advertising purposes. Depending on your consent and settings, ads may be personalized based on your interests. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
-<h2 id="consent">Your ad choices and consent</h2>
-<p>If you are in the European Economic Area, the UK or Switzerland, the app asks for your consent using Google's consent form before personalised ads are shown. You can change your choice at any time in the app under Settings &rarr; Ad privacy choices. Wherever you are, you can reset your advertising ID or opt out of personalised ads in your phone's Settings (Google &rarr; Ads, or Security &amp; privacy &rarr; Ads), and learn more at <a href="https://adssettings.google.com/">Google Ad Settings</a>. If you opt out, you will still see ads, but they will be less relevant.</p>
+<h2 id="consent">Your choices and consent</h2>
+<p>If you are in the European Economic Area, the UK or Switzerland, the app asks for your consent using Google's consent form before it loads any ads or sends any analytics or <a href="#crashes">crash reports</a>. Your answer covers all three. To find out whether it has to ask, the app contacts Google each time it starts, and tries again later if there is no connection. You can change your answer at any time in the app under Settings &rarr; Ad privacy choices. If you are too young to give this consent yourself where you live (under 16 in some countries), please ask a parent or guardian to answer the form with you.</p>
+<p>Wherever you are, you can turn analytics off with the "Usage statistics" switch in the app's Settings. You can also reset your advertising ID or opt out of personalized ads in your phone's Settings (Google &rarr; Ads, or Security &amp; privacy &rarr; Ads), and learn more at <a href="https://adssettings.google.com/">Google Ad Settings</a>. If you opt out, you will still see ads, but they will be less relevant.</p>
 
-<h2>Notifications</h2>
-<p>If you allow notifications, the app uses Google Firebase Cloud Messaging to deliver them. Firebase assigns your device a random push token and installation ID, used only to deliver notifications to the topics you chose in Settings (essential notices, and optionally game reminders and news &amp; offers). We do not link these IDs to you, store them on our own servers or use them for advertising. Game reminders (up to three a day, such as the daily puzzle or your streak) are scheduled on your device. You can turn notifications off in Settings or in Android's settings. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> for how Firebase processes data.</p>
+<h2 id="notifications">Notifications</h2>
+<p>Once notifications are allowed for the app, it uses Google Firebase Cloud Messaging to deliver them. (Android 13 and later ask you first; on older versions they are allowed until you turn them off.) Firebase then assigns your device a random push token, linked to the installation ID, and it is used only to deliver notifications: essential notices, and news &amp; offers if you have them on. New players get news &amp; offers only after saying yes; you can change this in Settings at any time. We do not link it to you, store it on our own servers or use it for advertising. Game reminders (up to three a day: the daily puzzle, your streak, events or a friendly nudge to play) are optional too, and are scheduled on your device. You can turn game reminders and news &amp; offers off in the app's Settings, and all notifications, essential notices included, in Android's settings. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> for how Firebase processes data.</p>
+
+<h2 id="rights">Your rights and our legal bases</h2>
+<p>Hakaru Games decides why and how the app uses the data described on this page, and is responsible for it. Data protection law in the European Economic Area, the UK and Switzerland (and similar laws elsewhere) asks for a reason, a "legal basis", for each use:</p>
+<ul>
+<li><strong>Your consent:</strong> ads, analytics and crash reports in the European Economic Area, the UK and Switzerland, and news &amp; offers notifications. You can withdraw it at any time, as easily as you gave it: under Settings &rarr; Ad privacy choices, and with the switches in Settings. What happened before that stays lawful.</li>
+<li><strong>Providing the game you asked for:</strong> signing in to Google Play Games, the cloud save, and the game reminders you have on.</li>
+<li><strong>Our legitimate interests</strong> in a game that works, is safe and can stay free: fetching game settings with Remote Config, essential notices, checking whether consent is needed, and, outside the European Economic Area, the UK and Switzerland, ads, analytics and crash reports.</li>
+</ul>
+<p>Depending on where you live, you have the right to:</p>
+<ul>
+<li>ask whether we use data about you, and get a copy of it;</li>
+<li>have wrong data corrected, or data deleted (see <a href="#delete">Deleting your data</a>);</li>
+<li>object to a use that is based on our legitimate interests, or have it restricted;</li>
+<li>receive data you gave us in a form you can take elsewhere;</li>
+<li>withdraw your consent;</li>
+<li>complain to the data protection authority where you live or work (in the UK, the <a href="https://ico.org.uk/">Information Commissioner's Office</a>).</li>
+</ul>
+<p>To use any of these rights, email <a href="mailto:info@hakaruinfotech.com">info@hakaruinfotech.com</a>. It costs nothing, and we answer within one month. Most of the data is linked only to random IDs on your phone, so we may have to ask you for such an ID to find it. Google processes data on servers in several countries, also outside your own; its <a href="https://policies.google.com/privacy/frameworks">data transfer frameworks</a> page explains how it is protected there.</p>
 
 <h2 id="delete">Deleting your data</h2>
 <p>To delete your Pawsition data:</p>
 <ul>
-<li><strong>Game progress on your phone:</strong> in Pawsition open Settings and choose "Reset all progress", or uninstall the app.</li>
+<li><strong>Game progress on your phone:</strong> in Pawsition open Settings and choose "Reset all progress", or uninstall the app. If you are signed in to Google Play Games, "Reset all progress" also replaces your cloud save with the new, empty game.</li>
 <li><strong>Cloud save:</strong> open the Google Play Games app, go to your profile, then Settings, and delete Pawsition's data (or remove it from your Google account's Play Games data at <a href="https://myaccount.google.com/">myaccount.google.com</a>). This deletes your saved game progress and Pawsition's Play Games data.</li>
 <li><strong>Notification IDs:</strong> the push token and installation ID are deleted when you uninstall the app.</li>
 <li><strong>Analytics:</strong> uninstalling the app resets its app instance ID, so new events are no longer linked to earlier ones. To have earlier analytics data deleted, email us (below) and we will ask Google to delete the data for your app instance.</li>
+<li><strong>Crash reports:</strong> these are deleted by Google after 90 days, as described above. Uninstalling the app also removes the random IDs, so new reports are no longer linked to earlier ones.</li>
 <li><strong>Advertising data:</strong> we hold none. You can reset or delete your advertising ID in your phone's Settings (Google &rarr; Ads). Data collected by Google AdMob is handled under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, and you can manage it at <a href="https://myaccount.google.com/">myaccount.google.com</a>.</li>
 </ul>
 <p>We keep no copy of any of this data ourselves. If you need help, email <a href="mailto:info@hakaruinfotech.com">info@hakaruinfotech.com</a>.</p>
 
-<h2>Ratings</h2>
-<p>After a few levels the app may show Google Play's own rating card. Any rating or review you leave is handled by Google Play; the app is not told whether or how you rated it.</p>
+<h2>Ratings and updates</h2>
+<p>When the app starts, and from time to time while it stays open, it asks the Google Play Store on your phone whether a newer version is available. After a few levels the app may show Google Play's own rating card. Any rating or review you leave is handled by Google Play; the app is not told whether or how you rated it.</p>
 
 <h2>Permissions</h2>
-<p>The app may ask for permission to show notifications, and it schedules reminders that survive a restart of your phone. It uses the internet and the advertising ID permission so Google AdMob can show ads. It does not access your precise location, contacts, camera, microphone or files.</p>
+<p>The app may ask for permission to show notifications, and it schedules reminders that survive a restart of your phone. It uses the internet and the advertising ID permission so Google AdMob can show ads and Firebase Analytics can work as described above. It does not access your precise location, contacts, camera, microphone or files.</p>
 
 <h2>Children</h2>
-<p>The app is not directed at children under 13, and we do not knowingly collect personal information from them. The third-party services the app uses are the Google services described above (Google Play Games, Firebase Cloud Messaging, Firebase Analytics, Firebase Remote Config, Google AdMob and Google Play's rating card). If you believe a child under 13 is using the app, contact us; you can also reset the advertising ID in the phone's Settings.</p>
+<p>The app is not directed at children under 13, and we do not knowingly collect personal information from them. The third-party services the app uses are the Google services described above (Google Play Games, Firebase Cloud Messaging, Firebase Analytics, Firebase Crashlytics, Firebase Remote Config, Google AdMob, and Google Play's rating card and update check). If you believe a child under 13 is using the app, contact us; you can also reset the advertising ID in the phone's Settings.</p>
 
 <h2>Changes</h2>
 <p>We will post any changes to this policy on this page and update the date above.</p>
